@@ -4,9 +4,11 @@
 ### Software Developer & Data Specialist | Mobile & Full-Stack Engineer
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nafi--ahmed.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://nafi-ahmed.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nafi_Ahmed-0077B5?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMS4xNDZDMCAuNTEzLjUyNiAwIDEuMTc1IDBoMTMuNjVDMTUuNDc0IDAgMTYgLjUxMyAxNiAxLjE0NnYxMy43MDhjMCAuNjMzLS41MjYgMS4xNDYtMS4xNzUgMS4xNDZIMS4xNzVDLjUyNiAxNiAwIDE1LjQ4NyAwIDE0Ljg1NHptNC45NDMgMTIuMjQ4VjYuMTY5SDIuNTQydjcuMjI1em0tMS4yLTguMjEyYy44MzcgMCAxLjM1OC0uNTU0IDEuMzU4LTEuMjQ4LS4wMTUtLjcwOS0uNTItMS4yNDgtMS4zNDItMS4yNDhTMi40IDMuMjI2IDIuNCAzLjkzNGMwIC42OTQuNTIxIDEuMjQ4IDEuMzI3IDEuMjQ4em00LjkwOCA4LjIxMlY5LjM1OWMwLS4yMTYuMDE2LS40MzIuMDgtLjU4Ni4xNzMtLjQzMS41NjgtLjg3OCAxLjIzMi0uODc4Ljg2OSAwIDEuMjE2LjY2MiAxLjIxNiAxLjYzNHYzLjg2NWgyLjQwMVY5LjI1YzAtMi4yMi0xLjE4NC0zLjI1Mi0yLjc2NC0zLjI1Mi0xLjI3NCAwLTEuODQ1LjctMi4xNjUgMS4xOTN2LjAyNWgtLjAxNmwuMDE2LS4wMjVWNi4xNjloLTIuNGMuMDMuNjc4IDAgNy4yMjUgMCA3LjIyNXoiLz48L3N2Zz4%3D)](https://linkedin.com/in/racer007)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nafi_Ahmed-0077B5?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMS4xNDZDMCAuNTEzLjUyNiAwIDEuMTc1IDBoMTMuNjVDMTUuNDc0IDAgMTYgLjUxMyAxNiAxLjE0NnYxMy43MDhjMCAuNjMzLS41MjYgMS4xNDYtMS4xNzUgMS4xNDZIMS4xNzVDLjUyNiAxNiAwIDE1LjQ4NyAwIDE0Ljg1NHptNC45NDMgMTIuMjQ4VjYuMTY5SDIuNTQydjcuMjI1em0tMS4yLTguMjEyYy44MzcgMCAxLjM1OC0uNTU0IDEuMzU4LTEuMjQ4LS4wMTUtLjcwOS0uNTItMS4yNDgtMS4zNDItMS4yNDhTMi40IDMuMjI2IDIuNCAzLjkzNGMwIC42OTQuNTIxIDEuMjQ4IDEuMzI3IDEuMjQ4em00LjkwOCA4LjIxMlY5LjM1OWMwLS4yMTYuMDE2LS40MzIuMDgtLjU4Ni4xNzMtLjQzMS41NjgtLjg3OCAxLjIzMi0uODc4Ljg2OSAwIDEuMjE2LjY2MiAxLjIxNiAxLjYzNHYzLjg2NWgyLjQwMVY5LjI1YzAtMi4yMi0xLjE4NC0zLjI1Mi0yLjc2NC0zLjI1Mi0xLjI3NCAwLTEuODQ1LjctMi4xNjUgMS4xOTN2LjAyNWgtLjAxNmwuMDE2LS4wMjVWNi4xNjloLTIuNGMuMDMuNjc4IDAgNy4yMjUgMCA3LjIyNXoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/nafi327444/)
 [![GitHub](https://img.shields.io/badge/GitHub-Nafi62742-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nafi62742)
 [![Email](https://img.shields.io/badge/Email-nafiahmed318%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nafiahmed318@gmail.com)
+
+🌐 **Explore my full portfolio, with project case studies, screenshots and research, at [nafi-ahmed.vercel.app](https://nafi-ahmed.vercel.app/)**
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Nafi62742&color=0ea5e9&style=flat-square&label=Profile+Views" alt="Profile Views" />
@@ -18,7 +20,7 @@
 
 ### 🌟 About Me
 
-- 🔭 **Current Role:** Software Developer at **[XORGeek](https://xorgeek.com/)**, Bangladesh (August 2023 – Present).
+- 🔭 **Current Role:** Software Developer at **[XORGeek](https://xorgeek.com/)**, Bangladesh (August 2023 – Present). Core engineer on **6 live production systems** for clients in Bangladesh and Japan.
 - 🎓 **Education:** B.Sc. in **Computer Science and Engineering (CSE)** from **Ahsanullah University of Science and Technology (AUST)**, Dhaka (*CGPA: 3.208 / 4.00*).
 - 📱 **Mobile Specialization:** Building production-grade, offline-first cross-platform mobile apps with **Flutter & Dart** on Google Play and Apple App Store.
 - 🌐 **Web & Cloud:** Architecting scalable frontend web applications with **Angular / TypeScript** and cloud backends on **Amazon Web Services (AWS)** & **Firebase**.
@@ -44,43 +46,65 @@
 
 ---
 
-### 🚀 Featured Production & Open Source Projects
+### 🚀 Featured Production Projects
+
+> Production work at **XORGeek**. Each project has a full case study with screenshots on my **[portfolio](https://nafi-ahmed.vercel.app/)**.
 
 #### 🏃‍♂️ [RunMate Club](https://runmate.club/)
-> **Marathon & Running Platform (Flutter / Firebase / GetX / SSLCommerz)**
-- Cross-platform marathon running companion built for iOS, Android, and Web admin.
-- Features hardened background GPS tracking with road-snap accuracy, anti-cheat fair play algorithms, live leaderboards, virtual run challenges, automated RFID completion certificates, and multi-merchant SSLCommerz payment integration.
-- 📲 **Get the App:** [Google Play Store](https://play.google.com/store/apps/details?id=com.xorgeek.runmate&hl=en) | [Apple App Store](https://apps.apple.com/us/app/runmate-club/id6781556409)
+> **Marathon & Running Platform (Flutter / Firebase RTDB / Cloud Functions / GetX / SSLCommerz)** · *Core Developer*
+- Cross-platform marathon running companion for iOS, Android and Web, with a full organizer admin portal. Built by XORGeek in collaboration with Nymph Solution.
+- Hardened background GPS tracking with road-snap accuracy, automatic finish-line detection, offline-first sync, 3-layer anti-cheat, region-scoped leaderboards, virtual run challenges, automated RFID completion certificates and multi-merchant SSLCommerz payments.
+- 📲 [Google Play](https://play.google.com/store/apps/details?id=com.xorgeek.runmate&hl=en) · [App Store](https://apps.apple.com/us/app/runmate-club/id6781556409) · [Organizer Admin](https://runmate.club/admin/) · 📖 [Case study](https://nafi-ahmed.vercel.app/project/runmate-club)
 
 #### 🏥 Koyama Shokai
-> **Hospital Linen & Logistics Request Management (Angular 21 / AWS Serverless / Lambda / S3)**
-- Japanese enterprise healthcare platform managing recurring daily linen-exchange sets and scheduled patient deliveries.
-- Features standalone Angular components, OnPush change detection, 4-tier Role-Based Access Control (RBAC), HttpOnly cookie session management, and automated PDF billing generation via jsPDF.
+> **Hospital Linen & Logistics Request Management (Angular 21 / TypeScript / RxJS / AWS Serverless)**
+- Japanese enterprise healthcare platform managing recurring linen-exchange plans, one-off add-on options and scheduled deliveries to patients across rooms and wards.
+- Standalone Angular components with OnPush change detection, 4-tier RBAC (Admin, Leader, Staff, Hospital Staff) with route guards and action-level permissions, an AWS API Gateway + Lambda REST backend, HttpOnly cookie sessions, automated jsPDF billing and Japanese localization.
+- 📖 [Case study](https://nafi-ahmed.vercel.app/project/koyama-shokai)
 
 #### 🐾 [Pet App (Dog & Cat Birth Records)](https://www.dogcatbirth-records.com/)
 > **Real-Time Pet Auction & Adoption Platform (Angular / Flutter / Python / AWS DynamoDB)**
-- Full-stack live pet auction and adoption platform for Japanese clients.
-- Built responsive web interfaces in Angular, native mobile app in Flutter, and low-latency bidding backends on AWS DynamoDB.
+- Full-stack live pet auction platform for a Japanese client: rich-media listings, reserve prices, live bidding with real-time countdowns, auction history and bid notifications.
+- Responsive Angular web app, native Flutter mobile app and Python REST APIs on AWS with low-latency DynamoDB storage.
+- 🔗 [Web App](https://www.dogcatbirth-records.com/app/index.html) · 📖 [Case study](https://nafi-ahmed.vercel.app/project/pet-app)
 
 #### 🔬 [Gram Stain Atlas](https://play.google.com/store/apps/details?id=jp.or.ohtahp.gramstain&hl=ja&pli=1)
-> **Medical Microbiology Visual Guide (Flutter / SQLite / Audio Engine)**
-- Comprehensive visual reference app for Gram staining microbiological techniques covering 50+ bacteria species with native audio pronunciations and offline SQLite storage.
-- 📲 **Available on:** [Google Play Store](https://play.google.com/store/apps/details?id=jp.or.ohtahp.gramstain&hl=ja&pli=1)
+> **Medical Microbiology Visual Guide (Flutter / Dart / SQLite)**
+- Clinical reference app for a Japanese medical institution covering 50+ bacteria species, with microscope slide photos, clinical explanations and native audio pronunciations.
+- Fully offline with local SQLite storage, which matters in clinical environments.
+- 📲 [Google Play](https://play.google.com/store/apps/details?id=jp.or.ohtahp.gramstain&hl=ja&pli=1) · 📖 [Case study](https://nafi-ahmed.vercel.app/project/gram-stain-atlas)
 
 #### 📦 [KEIAI Order App](https://keiai-app.com/app/)
-> **Prosthetics & Order Management (Flutter / Dart / Web & Mobile)**
-- Cross-platform ordering management application streamlining catalog search and live order placement across Japan.
+> **Prosthetics & Product Ordering (Flutter / Dart / Web & Mobile)**
+- Cross-platform ordering app for a Japanese organization: catalog search, order placement, real-time order status, authentication and order history from a single Flutter codebase.
+- 📖 [Case study](https://nafi-ahmed.vercel.app/project/keiai-order-app)
+
+#### 🏢 More client systems
+- 🚗 **Izumi** (Angular / Python / AWS DynamoDB): operations platform for a Japanese automotive service company covering repair intake, technician assignment, parts ordering, delivery scheduling and real-time workflow dashboards. 📖 [Case study](https://nafi-ahmed.vercel.app/project/izumi)
+- 📝 **Ginsen** (HTML5 / Python / AWS DynamoDB): enterprise form management system with admin-defined dynamic layouts, conditional and multi-step forms, and Python ingestion pipelines. 📖 [Case study](https://nafi-ahmed.vercel.app/project/ginsen)
 
 ---
 
-### 💻 Open Source Repositories & Highlights
+### 💻 Personal Projects & Open Source
 
-- 📍 [**Nearest-Location**](https://github.com/Nafi62742/Nearest-Location): Flutter app implementing Haversine coordinate proximity ranking algorithms.
-- 🎙️ [**Voice-record-and-player**](https://github.com/Nafi62742/Voice-record-and-player): Native Android audio recording & playback system using MediaRecorder APIs.
-- 🎂 [**Flour_To_Pastry**](https://github.com/Nafi62742/Flour_To_Pastry): Responsive artisan bakery website built with semantic HTML5 & CSS3.
-- 💰 [**Getfund**](https://github.com/Nafi62742/Getfund): Startup crowdfunding platform with interactive campaign dashboards built in ASP.NET MVC and SQL Server.
-- 🏫 [**School-Management-System**](https://github.com/Nafi62742/School-Management-System): Multi-role academic scheduling and grading system built in Java.
-- 🚤 [**Reckless Seas**](https://www.youtube.com/watch?v=BuX1QRPwhjU): C++ desktop boat game featuring a custom pseudo-3D parallax physics engine.
+#### 💎 [MELO](https://melo-bd.vercel.app/)
+> **Jewelry E-Commerce Storefront & Admin ERP (TypeScript / Supabase / PostgreSQL / Tailwind CSS / Vercel)**
+- Bilingual (English & Bengali) light-luxury jewelry store for Bangladesh with filtering, search, wishlist, Cash-on-Delivery and bKash TrxID checkout, plus live order tracking.
+- Supabase-backed admin console with diff-only CSV inventory sync, manual WhatsApp/Facebook order entry, RMB→BDT landed-cost and per-piece profit analytics, and stock controls.
+- 🐙 [GitHub](https://github.com/Nafi62742/melo) · 📖 [Case study](https://nafi-ahmed.vercel.app/project/melo)
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| 🔔 [**RemindLy**](https://github.com/Nafi62742/reminder_app) | Fully offline reminder, daily-routine and workout tracker with background notifications, drag-and-drop schedules and JSON backup/restore | Flutter · SQLite |
+| 📍 [**Nearest-Location**](https://github.com/Nafi62742/Nearest-Location) | Ranks locations by Haversine distance from a reference point, without external mapping APIs | Flutter · Dart |
+| 🎙️ [**Voice-record-and-player**](https://github.com/Nafi62742/Voice-record-and-player) | Offline audio recording & playback using MediaRecorder/MediaPlayer APIs | Java · Android SDK |
+| 💰 [**Getfund**](https://github.com/Nafi62742/Getfund) | Crowdfunding & business-pitch platform with campaign pages and funding-goal tracking | C# · ASP.NET MVC · SQL Server |
+| 🏫 [**School-Management-System**](https://github.com/Nafi62742/School-Management-System) | Role-based academic admin system for enrollment, grades and attendance | Java · SQL Server |
+| 🎂 [**Flour_To_Pastry**](https://github.com/Nafi62742/Flour_To_Pastry) | Responsive artisan bakery storefront | HTML5 · CSS3 |
+| 🗺️ **Pabo Kothay** | Android directory that helps tourists find nearby small businesses, with live listings | Java · Firebase |
+| 🚤 [**Reckless Seas**](https://www.youtube.com/watch?v=BuX1QRPwhjU) | Desktop boat game on a from-scratch pseudo-3D parallax engine (no Unity/Unreal) | C++ |
+
+👉 **See all 16 projects with screenshots at [nafi-ahmed.vercel.app/#projects](https://nafi-ahmed.vercel.app/#projects)**
 
 ---
 
@@ -121,7 +145,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Website-nafi--ahmed.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://nafi-ahmed.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nafi_Ahmed-0077B5?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMS4xNDZDMCAuNTEzLjUyNiAwIDEuMTc1IDBoMTMuNjVDMTUuNDc0IDAgMTYgLjUxMyAxNiAxLjE0NnYxMy43MDhjMCAuNjMzLS41MjYgMS4xNDYtMS4xNzUgMS4xNDZIMS4xNzVDLjUyNiAxNiAwIDE1LjQ4NyAwIDE0Ljg1NHptNC45NDMgMTIuMjQ4VjYuMTY5SDIuNTQydjcuMjI1em0tMS4yLTguMjEyYy44MzcgMCAxLjM1OC0uNTU0IDEuMzU4LTEuMjQ4LS4wMTUtLjcwOS0uNTItMS4yNDgtMS4zNDItMS4yNDhTMi40IDMuMjI2IDIuNCAzLjkzNGMwIC42OTQuNTIxIDEuMjQ4IDEuMzI3IDEuMjQ4em00LjkwOCA4LjIxMlY5LjM1OWMwLS4yMTYuMDE2LS40MzIuMDgtLjU4Ni4xNzMtLjQzMS41NjgtLjg3OCAxLjIzMi0uODc4Ljg2OSAwIDEuMjE2LjY2MiAxLjIxNiAxLjYzNHYzLjg2NWgyLjQwMVY5LjI1YzAtMi4yMi0xLjE4NC0zLjI1Mi0yLjc2NC0zLjI1Mi0xLjI3NCAwLTEuODQ1LjctMi4xNjUgMS4xOTN2LjAyNWgtLjAxNmwuMDE2LS4wMjVWNi4xNjloLTIuNGMuMDMuNjc4IDAgNy4yMjUgMCA3LjIyNXoiLz48L3N2Zz4%3D)](https://linkedin.com/in/racer007)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nafi_Ahmed-0077B5?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMS4xNDZDMCAuNTEzLjUyNiAwIDEuMTc1IDBoMTMuNjVDMTUuNDc0IDAgMTYgLjUxMyAxNiAxLjE0NnYxMy43MDhjMCAuNjMzLS41MjYgMS4xNDYtMS4xNzUgMS4xNDZIMS4xNzVDLjUyNiAxNiAwIDE1LjQ4NyAwIDE0Ljg1NHptNC45NDMgMTIuMjQ4VjYuMTY5SDIuNTQydjcuMjI1em0tMS4yLTguMjEyYy44MzcgMCAxLjM1OC0uNTU0IDEuMzU4LTEuMjQ4LS4wMTUtLjcwOS0uNTItMS4yNDgtMS4zNDItMS4yNDhTMi40IDMuMjI2IDIuNCAzLjkzNGMwIC42OTQuNTIxIDEuMjQ4IDEuMzI3IDEuMjQ4em00LjkwOCA4LjIxMlY5LjM1OWMwLS4yMTYuMDE2LS40MzIuMDgtLjU4Ni4xNzMtLjQzMS41NjgtLjg3OCAxLjIzMi0uODc4Ljg2OSAwIDEuMjE2LjY2MiAxLjIxNiAxLjYzNHYzLjg2NWgyLjQwMVY5LjI1YzAtMi4yMi0xLjE4NC0zLjI1Mi0yLjc2NC0zLjI1Mi0xLjI3NCAwLTEuODQ1LjctMi4xNjUgMS4xOTN2LjAyNWgtLjAxNmwuMDE2LS4wMjVWNi4xNjloLTIuNGMuMDMuNjc4IDAgNy4yMjUgMCA3LjIyNXoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/nafi327444/)
 [![GitHub](https://img.shields.io/badge/GitHub-Nafi62742-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nafi62742)
 [![Email](https://img.shields.io/badge/Email-nafiahmed318%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nafiahmed318@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B8801760887297-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801760887297)
